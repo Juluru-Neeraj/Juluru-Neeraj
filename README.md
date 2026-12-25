@@ -4,6 +4,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Exploring+AI+Agents" alt="Aspiring Data Analyst, SQL, Python, Power BI, exploring AI agents">
 </p>
 
+<p align="center">
+  <img src="assets/goku-loop.webp" width="720" alt="Goku standing in a glowing blue aura with clenched fists">
+</p>
+
 ## 👨‍💻 About me
 
 - 🎓 Third-year B.Tech student at VIT-AP, Amaravati
