@@ -1,5 +1,9 @@
 ## Hi there 👋
+<h1 align="center">Hi, I'm Juluru Neeraj 👋</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Exploring+AI+Agents" alt="Aspiring Data Analyst, SQL, Python, Power BI, exploring AI agents">
+</p>
 <!--
 **Juluru-Neeraj/Juluru-Neeraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
