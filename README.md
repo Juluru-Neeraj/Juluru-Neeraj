@@ -1,11 +1,11 @@
+<p align="center">
+  <img src="assets/neeraj-banner.webp" width="100%" alt="Juluru Neeraj, aspiring data analyst. SQL, Python, Power BI, AI agents. Open to data analyst internships. Goku powers up in a blue aura beside the name.">
+</p>
+
 <h1 align="center">Hi, I'm Juluru Neeraj 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Exploring+AI+Agents" alt="Aspiring Data Analyst, SQL, Python, Power BI, exploring AI agents">
-</p>
-
-<p align="center">
-  <img src="assets/goku-loop.webp" width="720" alt="Goku standing in a glowing blue aura with clenched fists">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Exploring+AI+Agents" alt="Aspiring Data Analyst, SQL, Python, Power BI, exploring AI agents">
 </p>
 
 ## 👨‍💻 About me
@@ -27,17 +27,3 @@
 **Programming and web**
 
 ![Programming and web skills: Java, C, C++, HTML, CSS, JavaScript](https://skillicons.dev/icons?i=java,c,cpp,html,css,js)
-<!--
-**Juluru-Neeraj/Juluru-Neeraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
